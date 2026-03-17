@@ -1,6 +1,6 @@
 <h1 align="center">✨ Full-Stack E-Commerce App (Mobile + Admin + API) ✨</h1>
 
-![Demo App](/admin/public/screenshot-for-readme.png)
+![Demo App](/admin/public/readme-image.png)
 
 ✨ **Highlights:**
 
@@ -21,8 +21,6 @@
 - 🚀 Deployment on Sevalla (API + Admin Dashboard)
 - 🖼️ Product Image Slider
 - ⚡ Data Fetching & Caching with TanStack Query
-- 🧰 End-to-End Git & GitHub Workflow (branches, commits, PRs, code reviews)
-- 🤖 CodeRabbit PR Analysis (security, quality, optimization)
 
 ---
 
